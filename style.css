@@ -1,0 +1,12 @@
+/* Two simple colors; a narrow centered page leaves roughly 80% open. */
+body {
+	box-sizing: border-box;
+	width: 20%;
+	min-height: 80vh;
+	margin: 10vh auto;
+	padding: 1rem;
+	background-color: #fff;
+	color: #222;
+	font-family: Arial, sans-serif;
+	line-height: 1.5;
+}
